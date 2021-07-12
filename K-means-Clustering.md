@@ -1,0 +1,1 @@
+In the project, I used 3 different values of k, k=1,2,3 to help identify clusters within the dataset. The data was projected into one-dimension using principle component analysis, so that clusters could be found.
